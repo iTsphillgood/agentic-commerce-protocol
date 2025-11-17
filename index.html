@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kihlströms Transport & Lastbilscenter - IVECO & Isuzu i Stockholm</title>
+    <style>
+        body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background-color: #ffffff; color: #1a202c; }
+        .header { background-color: #ffffff; padding: 1rem; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; }
+        .header .logo { height: 40px; }
+        .nav a { color: #2d3748; text-decoration: none; margin-left: 1.5rem; font-weight: 500; }
+        .nav a:hover { text-decoration: underline; }
+        .footer { background-color: #1a202c; color: #ffffff; padding: 4rem 2rem; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; }
+        .footer-col h3 { color: #f7b82f; font-size: 1.1rem; margin-bottom: 1rem; }
+        .footer-col p, .footer-col a { color: #e2e8f0; text-decoration: none; margin-bottom: 0.5rem; }
+        .footer-col a:hover { text-decoration: underline; }
+
+        /* Configurator Styles */
+        .configurator-section { padding: 4rem 2rem; background-color: #f7fafc; text-align: center; }
+        .container { max-width: 1100px; margin: 0 auto; }
+        .configurator-section h2 { font-size: 2.25rem; margin-bottom: 1rem; color: #1a202c; }
+        .configurator-section p { font-size: 1.1rem; color: #4a5568; margin-bottom: 3rem; }
+        .btn { display: inline-block; background-color: #f7b82f; color: #1a202c; padding: 0.75rem 1.5rem; font-weight: bold; text-decoration: none; border-radius: 4px; transition: background-color 0.2s; }
+        .btn:hover { background-color: #e0a82a; }
+
+        .configurator-step { display: none; }
+        .configurator-step:target { display: block; }
+
+        .vehicle-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; text-align: left; }
+        .vehicle-card { display: block; border: 1px solid #e2e8f0; border-radius: 8px; text-decoration: none; color: inherit; background-color: #fff; transition: box-shadow 0.2s, transform 0.2s; }
+        .vehicle-card:hover { box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05); transform: translateY(-4px); }
+        .vehicle-card img { width: 100%; height: 160px; object-fit: cover; border-top-left-radius: 8px; border-top-right-radius: 8px; }
+        .vehicle-card h3 { padding: 1rem; text-align: center; margin: 0; font-size: 1.2rem; }
+        .summary-box { background-color: #fff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 2rem; max-width: 600px; margin: 2rem auto; text-align: left; }
+        .summary-box h3 { font-size: 1.5rem; margin-top: 0; }
+        .summary-box p { color: #4a5568; }
+        .cta-buttons { margin-top: 2rem; display: flex; flex-direction: column; gap: 1rem; }
+        .btn-primary { background-color: #f7b82f; color: #1a202c; text-align: center;}
+        .btn-secondary { background-color: #2d3748; color: #fff; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <img src="https://www.kihlstroms.se/v3/wp-content/uploads/2025/04/logo-vector2.svg" alt="Kihlströms Logo" class="logo">
+        <nav class="nav">
+            <a href="index.html">Bilförsäljning</a>
+            <a href="#">Verkstad</a>
+            <a href="#">Kontakta oss</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="configurator-section" id="configurator-start">
+             <div class="container">
+                <h2>Transportbilar för snabb leverans</h2>
+                <p>Hitta och anpassa din nästa transportbil direkt. Snabbt, enkelt och utan krångel.</p>
+                <a href="#step1" class="btn">Bygg din transportbil</a>
+            </div>
+        </section>
+
+        <!-- Step 1: Vehicle Type Selection -->
+        <section id="step1" class="configurator-step configurator-section">
+            <div class="container">
+                <h2>Steg 1: Välj biltyp</h2>
+                <div class="vehicle-grid">
+                    <a href="#step2-skåpbil" class="vehicle-card">
+                        <img src="https://www.kihlstroms.se/v3/wp-content/uploads/2024/12/iveco-van-12m3-140-hk.jpg" alt="Skåpbil">
+                        <h3>Skåpbil</h3>
+                    </a>
+                    <a href="#step2-lift" class="vehicle-card">
+                        <img src="https://www.kihlstroms.se/v3/wp-content/uploads/2024/12/7e.jpg" alt="Skåp & Lift">
+                        <h3>Skåp & Lift</h3>
+                    </a>
+                    <a href="#step2-flakbil" class="vehicle-card">
+                        <img src="https://www.kihlstroms.se/v3/wp-content/uploads/2024/12/8e.jpg" alt="Flakbil">
+                        <h3>Flakbil</h3>
+                    </a>
+                    <a href="#step2-dubbelhytt" class="vehicle-card">
+                        <img src="https://www.kihlstroms.se/v3/wp-content/uploads/2024/12/6e.jpg" alt="Dubbelhytt">
+                        <h3>Dubbelhytt</h3>
+                    </a>
+                </div>
+                <p style="margin-top: 2rem;"><a href="#configurator-start">Avbryt</a></p>
+            </div>
+        </section>
+
+        <!-- Step 2 Sections -->
+        <section id="step2-skåpbil" class="configurator-step configurator-section">
+             <div class="container">
+                <p>Vald bil: <strong>Skåpbil</strong></p>
+                <h2>Steg 2: Välj drivlina</h2>
+                <div class="vehicle-grid">
+                    <a href="#step3-skåpbil-diesel" class="vehicle-card"><h3>Diesel/HVO100</h3></a>
+                    <a href="#step3-skåpbil-el" class="vehicle-card"><h3>100% Elektrisk</h3></a>
+                </div>
+                <p style="margin-top: 2rem;"><a href="#step1">Gå tillbaka</a></p>
+            </div>
+        </section>
+        <section id="step2-lift" class="configurator-step configurator-section">
+             <div class="container">
+                <p>Vald bil: <strong>Skåp & Lift</strong></p>
+                <h2>Steg 2: Välj drivlina</h2>
+                <div class="vehicle-grid">
+                    <a href="#step3-lift-diesel" class="vehicle-card"><h3>Diesel/HVO100</h3></a>
+                </div>
+                <p style="margin-top: 2rem;"><a href="#step1">Gå tillbaka</a></p>
+            </div>
+        </section>
+        <section id="step2-flakbil" class="configurator-step configurator-section">
+             <div class="container">
+                <p>Vald bil: <strong>Flakbil</strong></p>
+                <h2>Steg 2: Välj drivlina</h2>
+                <div class="vehicle-grid">
+                    <a href="#step3-flakbil-diesel" class="vehicle-card"><h3>Diesel/HVO100</h3></a>
+                </div>
+                <p style="margin-top: 2rem;"><a href="#step1">Gå tillbaka</a></p>
+            </div>
+        </section>
+        <section id="step2-dubbelhytt" class="configurator-step configurator-section">
+             <div class="container">
+                <p>Vald bil: <strong>Dubbelhytt</strong></p>
+                <h2>Steg 2: Välj drivlina</h2>
+                <div class="vehicle-grid">
+                    <a href="#step3-dubbelhytt-diesel" class="vehicle-card"><h3>Diesel/HVO100</h3></a>
+                </div>
+                <p style="margin-top: 2rem;"><a href="#step1">Gå tillbaka</a></p>
+            </div>
+        </section>
+
+        <!-- Step 3: Summary & CTA -->
+        <section id="step3-skåpbil-diesel" class="configurator-step configurator-section">
+            <div class="container">
+                <h2>Steg 3: Din konfiguration</h2>
+                <div class="summary-box">
+                    <h3>Din valda transportbil:</h3>
+                    <p><strong>Typ:</strong> Skåpbil</p>
+                    <p><strong>Drivlina:</strong> Diesel/HVO100</p>
+                    <div class="cta-buttons">
+                        <a href="tel:+468195626" class="btn btn-primary">Ring oss för offert</a>
+                        <a href="mailto:info.smista@kihlstroms.se?subject=Offertf%C3%B6rfr%C3%A5gan%3A%20Sk%C3%A5pbil%20(Diesel%2FHVO100)&body=Hej%2C%0A%0AJag%20%C3%A4r%20intresserad%20av%20en%20offert%20p%C3%A5%20en%20Sk%C3%A5pbil%20med%20Diesel%2FHVO100-motor.%0A%0AV%C3%A4nligen%20kontakta%20mig.%0A%0AMed%20v%C3%A4nlig%20h%C3%A4lsning%2C" class="btn btn-secondary">Maila din förfrågan</a>
+                    </div>
+                </div>
+                 <p style="margin-top: 2rem;"><a href="#step2-skåpbil">Gå tillbaka</a></p>
+            </div>
+        </section>
+        <section id="step3-skåpbil-el" class="configurator-step configurator-section">
+            <div class="container">
+                <h2>Steg 3: Din konfiguration</h2>
+                <div class="summary-box">
+                    <h3>Din valda transportbil:</h3>
+                    <p><strong>Typ:</strong> Skåpbil</p>
+                    <p><strong>Drivlina:</strong> 100% Elektrisk</p>
+                     <div class="cta-buttons">
+                        <a href="tel:+468195626" class="btn btn-primary">Ring oss för offert</a>
+                        <a href="mailto:info.smista@kihlstroms.se?subject=Offertf%C3%B6rfr%C3%A5gan%3A%20Sk%C3%A5pbil%20(100%25%20Elektrisk)&body=Hej%2C%0A%0AJag%20%C3%A4r%20intresserad%20av%20en%20offert%20p%C3%A5%20en%20Sk%C3%A5pbil%20med%20100%25%20Elektrisk%20drift.%0A%0AV%C3%A4nligen%20kontakta%20mig.%0A%0AMed%20v%C3%A4nlig%20h%C3%A4lsning%2C" class="btn btn-secondary">Maila din förfrågan</a>
+                    </div>
+                </div>
+                 <p style="margin-top: 2rem;"><a href="#step2-skåpbil">Gå tillbaka</a></p>
+            </div>
+        </section>
+        <!-- Add other summary sections similarly -->
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Stockholm Syd (Smista Allé)</h3>
+                <p>Smista Allé 19, 141 72 Segeltorp</p>
+                <a href="tel:+468195626">08-19 56 26</a><br>
+                <a href="mailto:info.smista@kihlstroms.se">info.smista@kihlstroms.se</a>
+            </div>
+            <div class="footer-col">
+                <h3>Stockholm Norr (Spånga)</h3>
+                <p>Finspångsgatan 49, 163 53 Spånga</p>
+                <a href="tel:+468195626">08-19 56 26</a><br>
+                <a href="mailto:info.norr@kihlstroms.se">info.norr@kihlstroms.se</a>
+            </div>
+            <div class="footer-col">
+                <h3>Öppettider</h3>
+                <p>Bilförsäljning: Mån–Fre 08:00–17:00</p>
+                <p>Verkstad: Mån–Fre 07:00–16:00</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
