@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IVECO Daily Kampanj | Kihlströms i Stockholm</title>
+    <meta name="description" content="Attraktiva kampanjpriser på utvalda IVECO Daily lagerbilar i Stockholm. Snabb leverans. Byggd som en lastbil, körs som en personbil.">
+
+    <style>
+        /* --- Base & Typography --- */
+        :root {
+            --primary-blue: #0A2240; /* Navy */
+            --primary-gold: #F7B82F;
+            --off-white: #F8F9FA;
+            --text-dark: #1A202C;
+            --text-light: #FFFFFF;
+            --border-light: #E2E8F0;
+        }
+        body {
+            margin: 0;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--text-light);
+            color: var(--text-dark);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* --- Header --- */
+        .header {
+            background-color: var(--text-light);
+            padding: 1rem 2rem;
+            border-bottom: 1px solid var(--border-light);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header__logo { height: 35px; }
+        .header__nav a {
+            color: var(--primary-blue);
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+        .header__nav a:hover { color: var(--primary-gold); }
+
+        /* --- Footer --- */
+        .footer {
+            background-color: var(--primary-blue);
+            color: var(--text-light);
+            padding: 4rem 2rem;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-col h3 {
+            color: var(--primary-gold);
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        .footer-col p, .footer-col a {
+            color: var(--border-light);
+            text-decoration: none;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .footer-col a:hover { text-decoration: underline; }
+
+        /* --- Campaign Page Specifics --- */
+        .hero {
+            background-color: var(--primary-blue);
+            color: var(--text-light);
+            text-align: center;
+            padding: 5rem 2rem;
+        }
+        .hero h1 { font-size: 2.8rem; margin: 0 0 1rem 0; }
+        .hero p { font-size: 1.2rem; max-width: 650px; margin: 0 auto; opacity: 0.9; }
+
+        .section { padding: 4rem 0; }
+        .section--off-white { background-color: var(--off-white); }
+        .section-title { text-align: center; font-size: 2.25rem; margin: 0 0 3rem 0; }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+        .benefit h3 { color: var(--primary-gold); }
+
+        .vehicle-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+        .vehicle-card {
+            background-color: var(--text-light);
+            border: 1px solid var(--border-light);
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .vehicle-card__image { width: 100%; height: 200px; object-fit: cover; }
+        .vehicle-card__content { padding: 1.5rem; flex-grow: 1; }
+        .vehicle-card__content h3 { margin: 0 0 0.5rem 0; }
+        .vehicle-card__price { font-size: 1.5rem; font-weight: bold; color: var(--primary-blue); margin: 0; }
+        .vehicle-card__actions { padding: 1.5rem; border-top: 1px solid var(--border-light); }
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-gold);
+            color: var(--primary-blue);
+            padding: 0.75rem 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 4px;
+            cursor: pointer;
+            border: none;
+        }
+        .btn:hover { background-color: #e0a82a; }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <img src="https://www.kihlstroms.se/v3/wp-content/uploads/2025/04/logo-vector2.svg" alt="Kihlströms Logo" class="header__logo">
+        <nav class="header__nav">
+            <a href="index.html">Bygg din bil</a>
+            <a href="campaign.html">Kampanjer</a>
+            <a href="kontakt.html">Verkstad</a>
+            <a href="kontakt.html">Kontakta oss</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>IVECO Daily Kampanj</h1>
+                <p>Gör en smart affär på Sveriges mest omtyckta lätta lastbil! Just nu har Kihlströms i Stockholm attraktiva kampanjpriser på utvalda IVECO Daily lagerbilar, redo för snabb leverans.</p>
+            </div>
+        </section>
+
+        <section class="section section--off-white">
+            <div class="container">
+                <h2 class="section-title">Dina Fördelar med IVECO Daily</h2>
+                <div class="benefits-grid">
+                    <div class="benefit">
+                        <h3>Byggd som en Lastbil</h3>
+                        <p>Daily unika lastbilsram ger oslagbar slitstyrka och flexibilitet för alla typer av jobb.</p>
+                    </div>
+                    <div class="benefit">
+                        <h3>Klassledande Komfort</h3>
+                        <p>Upplev oöverträffad komfort och prestanda med den 8-stegade Hi-Matic automatlådan.</p>
+                    </div>
+                    <div class="benefit">
+                        <h3>Snabb Leverans</h3>
+                        <p>Våra Fast Lane-modeller är färdigkonfigurerade och redo för snabb leverans i Stockholm.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Våra Kampanjmodeller</h2>
+                <div class="vehicle-grid">
+                    <div class="vehicle-card">
+                        <img class="vehicle-card__image" src="https://www.kihlstroms.se/v3/wp-content/uploads/2024/12/iveco-van-9m3-1.jpg" alt="Skåpbil 9m³">
+                        <div class="vehicle-card__content">
+                            <h3>Skåpbil 9m³</h3>
+                            <p>Perfekt för stadstrafik med Hi-Matic automat. Redo för HVO100.</p>
+                            <p class="vehicle-card__price">449 000 kr</p>
+                        </div>
+                        <div class="vehicle-card__actions">
+                            <a href="mailto:info.smista@kihlstroms.se?subject=Offertförfrågan: Skåpbil 9m³" class="btn">Begär Offert</a>
+                        </div>
+                    </div>
+                     <div class="vehicle-card">
+                        <img class="vehicle-card__image" src="https://www.kihlstroms.se/v3/wp-content/uploads/2024/12/8e.jpg" alt="Flakbil">
+                        <div class="vehicle-card__content">
+                            <h3>Flakbil</h3>
+                            <p>Praktisk flakbil med slitstarkt aluminiumflak och Hi-Matic automat.</p>
+                            <p class="vehicle-card__price">485 000 kr</p>
+                        </div>
+                        <div class="vehicle-card__actions">
+                            <a href="mailto:info.smista@kihlstroms.se?subject=Offertförfrågan: Flakbil" class="btn">Begär Offert</a>
+                        </div>
+                    </div>
+                    <div class="vehicle-card">
+                        <img class="vehicle-card__image" src="https://www.kihlstroms.se/v3/wp-content/uploads/2024/12/iveco-van-12m3-1.jpg" alt="Skåpbil 12m³">
+                        <div class="vehicle-card__content">
+                            <h3>Skåpbil 12m³</h3>
+                            <p>Rymligt och mångsidigt skåp med hög lastkapacitet och Hi-Matic.</p>
+                            <p class="vehicle-card__price">479 000 kr</p>
+                        </div>
+                        <div class="vehicle-card__actions">
+                            <a href="mailto:info.smista@kihlstroms.se?subject=Offertförfrågan: Skåpbil 12m³" class="btn">Begär Offert</a>
+                        </div>
+                    </div>
+                    <div class="vehicle-card">
+                        <img class="vehicle-card__image" src="https://www.kihlstroms.se/v3/wp-content/uploads/2024/12/iveco-edaily-1.jpg" alt="eDaily Skåpbil">
+                        <div class="vehicle-card__content">
+                            <h3>100% Elektrisk eDaily</h3>
+                            <p>Framtidens transportbil är här. Tyst, stark och helt utsläppsfri.</p>
+                            <p class="vehicle-card__price">Från 799 000 kr</p>
+                        </div>
+                        <div class="vehicle-card__actions">
+                            <a href="mailto:info.smista@kihlstroms.se?subject=Offertförfrågan: eDaily" class="btn">Begär Offert</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Stockholm Syd (Smista)</h3>
+                <p>Smista Allé 19<br>141 72 Segeltorp</p>
+                <a href="tel:+468195626">08-19 56 26</a><br>
+                <a href="mailto:info.smista@kihlstroms.se">info.smista@kihlstroms.se</a>
+            </div>
+            <div class="footer-col">
+                <h3>Stockholm Norr (Spånga)</h3>
+                <p>Finspångsgatan 49<br>163 53 Spånga</p>
+                <a href="tel:0854528700">08-545 287 00</a><br>
+                <a href="mailto:info.norr@kihlstroms.se">info.norr@kihlstroms.se</a>
+            </div>
+            <div class="footer-col">
+                <h3>Öppettider</h3>
+                <p>Bilförsäljning: Mån–Fre 08–17</p>
+                <p>Verkstad: Mån–Fre 07–16</p>
+            </div>
+            <div class="footer-col">
+                <h3>Företaget</h3>
+                <p>&copy; 2025 Kihlströms Lastbilar AB</p>
+                <p>Alla rättigheter förbehållna.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
